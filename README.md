@@ -254,19 +254,19 @@ https://laicai.us/download/laicai/mac/LaiCai-2.0.0-mac.dmg
 
 ## 🌍 官方网站
 
-https://www.laicai.us/en/
+https://www.laicai.us/zh-CN/
 
 ---
 
 ## 📘 使用教程
 
-https://www.laicai.us/en/guide/
+https://www.laicai.us/zh-CN/guide/
 
 ---
 
 ## 📚 相关技术文章
 
-https://www.laicai.us/en/blog/
+https://www.laicai.us/zh-CN/blog/
 
 ---
 
@@ -309,7 +309,7 @@ scrcpy 替代方案
 
 访问官网获取最新版本：
 
-https://www.laicai.us/en/
+https://www.laicai.us/zh-CN/
 
 ---
 
